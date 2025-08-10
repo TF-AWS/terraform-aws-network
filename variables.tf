@@ -27,7 +27,7 @@ variable "subnet_az" {
   description = "The list of the Availability Zones where we want deploy our subnets, by default the value is [\"us-east-1a\"]"
   type        = list(string)
   validation {
-    condition = 
+    condition = ""
     error_message = ""
   }
   default     = ["us-east-1a"]
