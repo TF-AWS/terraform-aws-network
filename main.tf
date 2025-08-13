@@ -21,8 +21,8 @@ resource "aws_internet_gateway" "network_igw" {
     CreateDate = formatdate("DD MMM YYYY hh:mm ZZZ", timestamp())
     Author     = var.tag_author
     Project    = var.tag_project
-  }
-}
+  } 
+} 
 
 # combien de subnet public ?
 # une table de routage pour toute subnet public
